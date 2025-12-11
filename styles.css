@@ -1,0 +1,100 @@
+/* -------- RESET -------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* -------- BODY -------- */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to bottom right, #e8f4 #ffffffff);
+    padding: 30px;
+    color: #2b3a55;
+}
+
+/* -------- TITRE -------- */
+h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    font-weight: 800;
+    color: #25557b;
+}
+
+/* -------- TEXTE -------- */
+p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* -------- BOÎTES VALEURS -------- */
+.game-box {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+    gap: 50px;
+}
+
+.value-box {
+    width: 180px;
+    height: 180px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    font-size: 70px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform .2s;
+}
+
+/* Effet au hover façon Lumosity */
+.value-box:hover {
+    transform: scale(1.08);
+}
+
+/* -------- INFO -------- */
+.info {
+    margin: 30px 0;
+}
+
+.info p {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* -------- MESSAGE -------- */
+#message {
+    height: 35px;
+    margin: 10px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* -------- CHRONO -------- */
+#timer {
+    font-size: 28px;
+    font-weight: 700;
+    padding: 10px;
+    color: #c0392b;
+}
+
+/* -------- BOUTON -------- */
+#start-btn {
+    padding: 12px 25px;
+    font-size: 22px;
+    border: none;
+    border-radius: 15px;
+    background: #4cff97;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: .2s;
+}
+
+#start-btn:hover {
+    background: #3e82d6;
+    transform: translateY(-3px);
+}
